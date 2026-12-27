@@ -15,7 +15,7 @@
    "Entries with no announced date use date:null plus a date_window string. Never assign a placeholder date to an undated event."
   ],
   "fields": "ticker | name | type | date (YYYY-MM-DD) | time_ct | note | source | verified",
-  "last_updated": "2026-08-26"
+  "last_updated": "2026-12-27"
  },
  "events": [
   {
@@ -863,6 +863,167 @@
    "note": "WEBEXONE 2026, Oct 5-8, Austin TX - Cisco-HOSTED annual customer conference, themed on agentic AI for collaboration and customer experience. CORRECTION: the 10/03 sweep said CSCO had nothing in the 10/5-10/9 window. That was wrong - it was searched under \"investor day\" and \"financial community\" categories and this is a product/customer conference, which that filter missed. PRIOR DATES: 2025-09-28 to 10-01 (San Diego, Marriott Marquis), 2024-10-21 to 10-24 (Miami area, Diplomat Beach Resort, 5th annual). A customer conference is a PRODUCT event, not guidance - weight below an investor day. Cisco October is dense beyond this: OCP Global Summit 10/12-15, Gartner IT Symposium 10/19-22, NVIDIA GTC Berlin 10/20-22, Partner Summit 10/26-28 Vancouver. Earnings 11/12.",
    "source": "Cisco events calendar + Webex blog, swept 2026-10-03",
    "verified": true
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "type": "product_event",
+   "date": "2027-03-15",
+   "time_ct": null,
+   "note": "GTC 2027, San Jose - NVIDIA's flagship AI/GPU roadmap event, historically the venue for major new hardware/platform announcements. NVIDIA's own site has a one-day discrepancy: the GTC home page lists March 15-18, 2027 while the FAQ page lists March 14-18 (the 14th is likely a pre-conference training day) - confirm the exact keynote day before trading it.",
+   "source": "https://www.nvidia.com/gtc/home.html ; https://www.nvidia.com/en-us/gtc/faq/",
+   "verified": true
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "type": "product_event",
+   "date": "2027-01-05",
+   "time_ct": "5:00pm-7:30pm",
+   "note": "CES 2027 Global Flagship Event, The Venetian Las Vegas - confirmed via Intel's own newsroom media alert. Intel has used this exact slot for major architecture reveals before (Panther Lake/18A at CES 2026); tech press speculates Nova Lake desktop CPU content but that detail is unconfirmed.",
+   "source": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html",
+   "verified": true
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "type": "investor_day",
+   "date": "2027-02-22",
+   "time_ct": null,
+   "note": "2027 Investor Day, New York City - executive management presenting forward targets/guidance. Investor days are the highest-signal event type on this calendar for a money-center bank. Agenda/time not yet published.",
+   "source": "https://www.businesswire.com/news/home/20260615939282/en/JPMorganChase-Announces-2027-Investor-Day",
+   "verified": true
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood",
+   "type": "product_launch",
+   "date": null,
+   "date_window": "targeted January 2027 - pending regulatory approval, no firm date announced",
+   "time_ct": null,
+   "note": "Weekend/24-hour equities trading launch - a genuinely new revenue stream and a heavily-marketed strategic push flagged at Robinhood's own Sept 2026 HOOD Summit. Undated on purpose per house rule; watch investors.robinhood.com and financial press for the firm date, which is itself likely to move the stock when it lands.",
+   "source": "WSJ, reported 2026-11-30; Robinhood HOOD Summit announcement 2026-09-29",
+   "verified": false
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood",
+   "type": "monthly_results",
+   "date": null,
+   "date_window": "2027-01-08 to 2027-01-15",
+   "time_ct": null,
+   "note": "December 2026 monthly operating data (trading volumes, crypto notional, margin balances) - Robinhood's monthly releases have moved the stock on volume/crypto metrics before. Pattern: November 2026 data was released 2026-12-10. No 2027-specific date confirmed yet.",
+   "source": "investors.robinhood.com monthly operating data release history (Nov 2026 data released 2026-12-10)",
+   "verified": false
+  },
+  {
+   "ticker": "C",
+   "name": "Citigroup",
+   "type": "spinoff",
+   "date": null,
+   "date_window": "Q1 2027 - CEO guidance on the 2026-10-13 Q3 earnings call, no firm date announced",
+   "time_ct": null,
+   "note": "Banamex deconsolidation, guided by CEO Jane Fraser to conclude in Q1 2027 with an estimated ~$9B accounting loss, ahead of a planned Banamex IPO (unconfirmed size >$3B). A balance-sheet event of this size on a major bank clears the bar even though undated; the deconsolidation date and any IPO filing are each separately tradeable.",
+   "source": "https://www.bloomberglinea.com/latinoamerica/mexico/citi-espera-concluir-desconsolidacion-de-banamex-en-primer-trimestre-de-2027-ernesto-torres-cantu/",
+   "verified": false
+  },
+  {
+   "ticker": "WULF",
+   "name": "TeraWulf",
+   "type": "capacity",
+   "date": null,
+   "date_window": "by end of Q1 2027 (company-guided target, ~2027-03-31)",
+   "time_ct": null,
+   "note": "CB-5 168MW data center delivery at Lake Mariner, guided to lift total capacity to 438MW and annualized contracted lease revenue to ~$700M exiting Q1 2027. Follows the CB-4 delivery (2026-12-16, already past). A capacity/contracted-revenue step-up of this size is a real catalyst for a small-cap name.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+   "verified": false
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "type": "delivery_report",
+   "date": null,
+   "date_window": "2027-01-02 to 2027-01-06",
+   "time_ct": "premarket",
+   "note": "Q4 2026 production/deliveries. Historically reported the first 2-4 business days of the quarter, premarket. No 2027-specific date confirmed by Tesla yet. flagged_huge.",
+   "source": "catalysts.json recurring_patterns; Tesla IR cadence (Q3 2026 precedent)",
+   "verified": false
+  },
+  {
+   "ticker": "RIVN",
+   "name": "Rivian",
+   "type": "delivery_report",
+   "date": null,
+   "date_window": "2027-01-02 to 2027-01-08",
+   "time_ct": null,
+   "note": "Q4 2026 production/deliveries, early in the month after quarter-end per Rivian's own cadence (Q4 2025 figures were released 2026-01-02). No 2027-specific date confirmed yet. flagged_huge.",
+   "source": "catalysts.json recurring_patterns; Rivian IR cadence (Q4 2025 precedent)",
+   "verified": false
+  },
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "type": "sales_report",
+   "date": null,
+   "date_window": "2027-01-04 to 2027-01-06",
+   "time_ct": null,
+   "note": "Q4/full-year 2026 US sales, first business day after quarter-end (the full-year 2025 release was 2026-01-05). No 2027-specific date confirmed yet. flagged_huge.",
+   "source": "catalysts.json recurring_patterns",
+   "verified": false
+  },
+  {
+   "ticker": "F",
+   "name": "Ford",
+   "type": "sales_report",
+   "date": null,
+   "date_window": "2027-01-04 to 2027-01-07",
+   "time_ct": null,
+   "note": "December/Q4 2026 US sales. Ford's most recent Q4/full-year 2025 release was 2026-01-06. No 2027-specific date confirmed yet; confirm current reporting cadence (Ford has shifted between monthly and quarterly disclosure) before trading it. flagged_huge.",
+   "source": "catalysts.json recurring_patterns",
+   "verified": false
+  },
+  {
+   "ticker": "COST",
+   "name": "Costco",
+   "type": "monthly_sales",
+   "date": "2027-01-06",
+   "time_ct": null,
+   "note": "December 2026 sales results. WEAKLY SOURCED: a Kalshi prediction-market contract is keyed to '06jan27' and a paywalled retail-trade article reportedly names Jan 6, but neither is a Costco IR release or newswire - treat as tentative. Pattern precedent: Dec 2025 sales were reported 2026-01-07. flagged_huge. CONFIRM at investor.costco.com in the final days of December.",
+   "source": "Kalshi '06jan27' Costco-sales contract; secondary retail-trade coverage, Dec 2026 (unverified against Costco IR)",
+   "verified": false
+  },
+  {
+   "ticker": "LCID",
+   "name": "Lucid Group",
+   "type": "delivery_report",
+   "date": null,
+   "date_window": "2027-01-04 to 2027-01-07",
+   "time_ct": null,
+   "note": "Q4/full-year 2026 production & delivery report. Lucid's cadence has been consistent (Q4 2025 reported 2026-01-05; Q3 2026 reported 2026-10-05) and delivery misses/beats have moved LCID meaningfully before. No 2027-specific date confirmed yet.",
+   "source": "catalysts.json recurring-cadence inference from https://media.lucidmotors.com/en/newsitem/1060 (Q4 2025 release) and the Q3 2026 release",
+   "verified": false
+  },
+  {
+   "ticker": "HL",
+   "name": "Hecla Mining",
+   "type": "investor_day",
+   "date": null,
+   "date_window": "late January 2027 (pattern-based estimate; 2026 Investor Day was 2026-01-26, announced 2026-01-05)",
+   "time_ct": null,
+   "note": "Hecla has paired an Investor Day with full-year production results and next-year guidance in late January each of the last several years. No 2027 date announced yet - watch ir.hecla-mining.com in early January. Guidance resets are high-signal for a name trading on metals-price sentiment.",
+   "source": "https://www.businesswire.com/news/home/20260105134526/en/Hecla-Announces-2026-Investor-Day/ (2026 precedent; 2027 not yet announced)",
+   "verified": false
+  },
+  {
+   "ticker": "TSM",
+   "name": "Taiwan Semiconductor",
+   "type": "monthly_sales",
+   "date": null,
+   "date_window": "2027-01-08 to 2027-01-12",
+   "time_ct": null,
+   "note": "December 2026 monthly revenue - the market's closest real-time read on AI/semiconductor demand. TSMC has reported around the 10th of each month (Dec 2025 revenue was released 2026-01-09); this cadence repeats monthly through the window (next around Feb 10 and Mar 10, 2027). No 2027-specific date confirmed yet.",
+   "source": "catalysts.json recurring-cadence inference from pr.tsmc.com monthly revenue release history",
+   "verified": false
   }
  ],
  "universe": {
